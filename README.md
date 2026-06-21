@@ -2,7 +2,7 @@
 
 Türkiye Yüzyılı Maarif Modeli **MAT.10.7.1 — Koşullu olasılık ile çıkarım** kazanımıyla uyumlu, tarayıcıda çalışan interaktif bir matematik dersi ve yazdırmaya hazır çalışma kâğıdı.
 
-🔗 **Canlı ders:** GitHub Pages açıldıktan sonra `https://<kullanıcı-adı>.github.io/<repo-adı>/`
+🔗 **Canlı ders:** https://hakanatas.github.io/matematik-olasilik/
 
 ## İçindekiler
 
@@ -33,7 +33,7 @@ Türkiye Yüzyılı Maarif Modeli **MAT.10.7.1 — Koşullu olasılık ile çık
 
 ### GitHub Pages ile yayınlamak
 
-Depo ayarlarından **Settings → Pages → Branch: `main` / (root) → Save** seçeneğiyle ders birkaç dakika içinde yukarıdaki adreste yayınlanır.
+Bu depoda GitHub Pages **`main` / (root)** kaynağıyla etkindir; ders yukarıdaki canlı adreste yayınlanır. Yayını yeniden yapılandırmak için: **Settings → Pages → Branch: `main` / (root) → Save**.
 
 ---
 
