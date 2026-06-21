@@ -15,7 +15,8 @@ Türkiye Yüzyılı Maarif Modeli **MAT.10.7.1 — Koşullu olasılık ile çık
 ## Derste neler var?
 
 - **Akıcı anlatım:** bilginin olasılığı nasıl değiştirdiği, örnek uzayın daralması, bağımlı/bağımsız olaylar, çarpım kuralı ve koşullu olasılık formülü.
-- **4 interaktif etkinlik:**
+- **5 interaktif etkinlik:**
+  - 👧👦 İki çocuklu aile — koşul seçince örnek uzayın daralması
   - 🎒 Torbadan top çekme (iadeli/iadesiz → bağımsız/bağımlı)
   - 🌳 Tıklanabilir ağaç diyagramı
   - 🚪 Monty Hall oyunu + 500 oyunluk otomatik simülasyon

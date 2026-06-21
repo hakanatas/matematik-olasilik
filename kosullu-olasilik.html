@@ -618,9 +618,9 @@ function initFamily(){
     {k:'EE',kids:'👦👦',both:false}
   ];
   var conds=[
-    {id:'none',label:'Koşul yok',test:function(){return true;}},
-    {id:'atleast',label:'En az biri kız',test:function(o){return o.k.indexOf('K')>=0;}},
-    {id:'first',label:'İlk çocuk kız',test:function(o){return o.k[0]==='K';}}
+    {id:'none',label:'Koşul yok',phrase:'koşul yok',test:function(){return true;}},
+    {id:'atleast',label:'En az biri kız',phrase:'en az biri kız',test:function(o){return o.k.indexOf('K')>=0;}},
+    {id:'first',label:'İlk çocuk kız',phrase:'ilk çocuk kız',test:function(o){return o.k[0]==='K';}}
   ];
   var active='none';
 
@@ -658,7 +658,7 @@ function initFamily(){
     if(active==='none'){
       txt='Koşul yokken örnek uzayda <b>4</b> eşit olasılıklı durum var. İki kız olma olasılığı = '+frac(favs.length,kept.length)+'.';
     }else{
-      txt='Koşulu sağlayan <b>'+kept.length+'</b> durum kaldı (gri olanlar elendi). Bunların <b>'+favs.length+'</b> tanesinde iki çocuk da kız. Yani P(iki kız | '+cond.label.toLowerCase()+') = '+frac(favs.length,kept.length)+' = '+frac(s[0],s[1])+'.';
+      txt='Koşulu sağlayan <b>'+kept.length+'</b> durum kaldı (gri olanlar elendi). Bunların <b>'+favs.length+'</b> tanesinde iki çocuk da kız. Yani P(iki kız | '+cond.phrase+') = '+frac(favs.length,kept.length)+' = '+frac(s[0],s[1])+'.';
     }
     resEl.innerHTML=txt;
   }
